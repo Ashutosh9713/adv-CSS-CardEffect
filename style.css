@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+/* :root{
+    --rotate: 0deg
+} */
+
+@keyframes borderAnimation {
+    /* jha se */
+    from{
+         box-shadow: 0 0 20px rgb(175, 36, 36);
+        background-color: red;
+         --rotate: 0deg;
+          /* background-color: red; */
+    }
+    /* jha tak */
+    to{
+         box-shadow: 0 0 20px rgb(96, 96, 96);
+        background-color: white;
+         --rotate: 360deg;
+           /* background-color: white; */
+    }
+}
+.box{
+    height: 300px;
+    max-width: 300px;
+    padding-inline: 10px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    color: whitesmoke;
+    
+    text-align: center;
+    border-radius:10px;
+    background: linear-gradient(black) padding-box,
+                conic-gradient(from var(--rotate) , black , red ,black) border-box;
+    background-color: rgb(13, 13, 13);
+    box-shadow: 0 0 20px rgb(175, 36, 36);
+    animation: borderAnimation 5s ; 
+    animation-iteration-count: infinite;
+    border: 5px solid rgb(255, 255, 255 ,0);
+    animation: changeColor 3s forwards infinite alternate;
+    animation-timing-function: linear;
+    animation-play-state: paused;
+    color: whitesmoke;
+     text-shadow: 0px 0px 0px rgb(255, 15, 55);
+   
+    
+   
+
+    /* forward- final stage me hi ruk jayega */
+    /* infinate - ulimited bar chkega  */
+    /* alternate - aage piche jata rhega  */
+
+    transition: all 0.4s ease-in;
+}
+.box>h1{
+     
+}
+.box:hover{
+     text-shadow: 0px 0px 50px rgb(255, 15, 55);
+    color: rgba(255, 15, 55, 0.718);
+    scale: 1.01;
+    animation-play-state: running;
+}
+/* bloom effect on text */
+
+.box> .img{
+     width: 100%;
+     height: 80%;
+     object-fit: cover;
+      border-radius:10px ;
+
+
+
+}
